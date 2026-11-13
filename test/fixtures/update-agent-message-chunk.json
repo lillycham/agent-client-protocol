@@ -1,0 +1,7 @@
+{
+  "sessionId": "sess_abc123",
+  "update": {
+    "sessionUpdate": "agent_message_chunk",
+    "content": { "type": "text", "text": "Let me read it." }
+  }
+}

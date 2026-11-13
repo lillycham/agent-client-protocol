@@ -1,0 +1,87 @@
+cabal-version:      3.0
+name:               agent-client-protocol
+version:            0.1.0.0
+synopsis:           The Agent Client Protocol (ACP) for clients and agents
+description:
+  Types and a JSON-RPC connection for the Agent Client Protocol
+  (<https://agentclientprotocol.com>), the protocol that editors and
+  other clients use to drive coding agents over stdio.
+
+license:            MIT
+license-file:       LICENSE
+author:             Lilly Cham
+maintainer:         me@lillycham.com
+category:           Network, AI
+build-type:         Simple
+extra-doc-files:
+  CHANGELOG.md
+  README.md
+
+extra-source-files:
+  schema/LICENSE
+  schema/README.md
+  schema/v1/meta.json
+  schema/v1/schema.json
+  test/fixtures/*.json
+
+common shared
+  default-language:   GHC2021
+  default-extensions:
+    DataKinds
+    DuplicateRecordFields
+    GADTs
+    LambdaCase
+    NoFieldSelectors
+    OverloadedRecordDot
+    OverloadedStrings
+    TypeFamilies
+
+  ghc-options:        -Wall
+
+library
+  import:          shared
+  hs-source-dirs:  src
+  exposed-modules:
+    ACP
+    ACP.Client
+    ACP.Connection
+    ACP.JsonRpc
+    ACP.Method
+    ACP.Types
+
+  build-depends:
+    , aeson       >=2.1 && <2.3
+    , async       >=2.2 && <2.3
+    , base        >=4.18 && <5
+    , bytestring  >=0.11 && <0.13
+    , containers  >=0.6 && <0.8
+    , process     >=1.6 && <1.7
+    , stm         >=2.5 && <2.6
+    , text        >=2.0 && <2.2
+
+test-suite spec
+  import:         shared
+  type:           exitcode-stdio-1.0
+  hs-source-dirs: test
+  main-is:        Main.hs
+  other-modules:
+    ClientTests
+    ConnectionTests
+    Fixtures
+    JsonRpcTests
+    MethodTests
+    TypesTests
+
+  ghc-options:    -threaded -rtsopts "-with-rtsopts=-N" -Wno-orphans
+  build-depends:
+    , aeson
+    , agent-client-protocol
+    , async
+    , base
+    , bytestring
+    , containers
+    , stm
+    , tasty             >=1.4
+    , tasty-hunit       >=0.10
+    , tasty-quickcheck  >=0.10
+    , text

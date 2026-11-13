@@ -1,0 +1,8 @@
+{
+  "sessionId": "sess_abc123",
+  "prompt": [
+    { "type": "text", "text": "Can you look at this file?" },
+    { "type": "resource_link", "uri": "file:///home/me/project/Main.hs", "name": "Main.hs", "mimeType": "text/x-haskell" },
+    { "type": "image", "mimeType": "image/png", "data": "iVBORw0KGgo=" }
+  ]
+}

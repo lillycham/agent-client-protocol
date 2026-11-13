@@ -1,0 +1,13 @@
+{
+  "sessionId": "sess_abc123",
+  "update": {
+    "sessionUpdate": "tool_call_update",
+    "toolCallId": "call_001",
+    "status": "completed",
+    "content": [
+      { "type": "content", "content": { "type": "text", "text": "module Main where" } },
+      { "type": "diff", "path": "/home/me/project/Main.hs", "oldText": "main = pure ()", "newText": "main = putStrLn \"hi\"" },
+      { "type": "terminal", "terminalId": "term_1" }
+    ]
+  }
+}

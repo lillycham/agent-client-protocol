@@ -1,0 +1,8 @@
+{
+  "protocolVersion": 1,
+  "clientCapabilities": {
+    "fs": { "readTextFile": true, "writeTextFile": false },
+    "terminal": false
+  },
+  "clientInfo": { "name": "example-client", "title": "Example Client", "version": "0.1.0" }
+}

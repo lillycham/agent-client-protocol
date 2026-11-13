@@ -1,0 +1,23 @@
+{
+  "cwd": "/home/me/project",
+  "mcpServers": [
+    {
+      "name": "files",
+      "command": "/usr/local/bin/mcp-files",
+      "args": ["--stdio"],
+      "env": [{ "name": "LOG_LEVEL", "value": "debug" }]
+    },
+    {
+      "type": "http",
+      "name": "search",
+      "url": "https://example.com/mcp",
+      "headers": [{ "name": "Authorization", "value": "Bearer xyz" }]
+    },
+    {
+      "type": "sse",
+      "name": "old",
+      "url": "https://example.com/sse",
+      "headers": []
+    }
+  ]
+}

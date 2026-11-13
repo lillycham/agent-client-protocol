@@ -1,0 +1,4 @@
+{
+  "sessionId": "sess_abc123",
+  "update": { "sessionUpdate": "tool_call", "toolCallId": "call_002", "title": "Thinking" }
+}

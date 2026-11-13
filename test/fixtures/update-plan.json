@@ -1,0 +1,11 @@
+{
+  "sessionId": "sess_abc123",
+  "update": {
+    "sessionUpdate": "plan",
+    "entries": [
+      { "content": "Read Main.hs", "priority": "high", "status": "completed" },
+      { "content": "Fix the bug", "priority": "medium", "status": "in_progress" },
+      { "content": "Run the tests", "priority": "low", "status": "pending" }
+    ]
+  }
+}

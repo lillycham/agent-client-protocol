@@ -1,0 +1,4 @@
+{
+  "sessionId": "sess_abc123",
+  "update": { "sessionUpdate": "usage_update", "used": 1200, "size": 200000 }
+}

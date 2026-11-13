@@ -1,0 +1,12 @@
+{
+  "sessionId": "sess_abc123",
+  "update": {
+    "sessionUpdate": "tool_call",
+    "toolCallId": "call_001",
+    "title": "Reading Main.hs",
+    "kind": "read",
+    "status": "pending",
+    "locations": [{ "path": "/home/me/project/Main.hs", "line": 1 }],
+    "rawInput": { "path": "/home/me/project/Main.hs" }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "sessionId": "sess_abc123",
+  "toolCall": { "toolCallId": "call_003", "title": "Write Main.hs", "kind": "edit" },
+  "options": [
+    { "optionId": "allow", "name": "Allow once", "kind": "allow_once" },
+    { "optionId": "always", "name": "Always allow", "kind": "allow_always" },
+    { "optionId": "reject", "name": "Reject", "kind": "reject_once" }
+  ]
+}
